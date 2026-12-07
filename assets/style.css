@@ -552,12 +552,27 @@ a{
 }
 
 /* Di layar HP kecil, sembunyikan teks agar tombol tetap mungil */
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   .affiliate-text {
     display: none;
   }
+
   .floating-affiliate-btn {
-    padding: 12px;
+    bottom: 88px; /* Naik di atas bottom dock menu */
+    left: 16px;
+    padding: 9px 11px;
+    gap: 5px;
+    z-index: 998;
+  }
+
+  .floating-affiliate-btn svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .affiliate-badge {
+    font-size: 10px;
+    padding: 1px 5px;
   }
 }
 
