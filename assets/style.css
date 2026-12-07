@@ -735,3 +735,29 @@ a{
 .affiliate-buy-btn:hover {
   background-color: #f59e0b;
 }
+
+/* === EMBED GOOGLE MAPS === */
+.maps-embed-box {
+  position: relative;
+  width: 100%;
+  height: 270px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(180, 134, 11, 0.22);
+  box-shadow: 0 10px 25px rgba(24, 24, 27, 0.06);
+  background-color: #f4f4f5;
+}
+
+.maps-embed-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .maps-embed-box {
+    height: 220px;
+    border-radius: 16px;
+  }
+}
