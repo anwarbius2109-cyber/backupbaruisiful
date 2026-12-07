@@ -575,3 +575,57 @@ fetch("data/porto.json")
 
 
   });
+
+// === LOGIKA KERANJANG KUNING AFFILIATE ===
+document.addEventListener("DOMContentLoaded", () => {
+  const btnKeranjang = document.getElementById("btnKeranjangAffiliate");
+  const modalAffiliate = document.getElementById("modalAffiliate");
+  const closeModal = document.getElementById("closeModalAffiliate");
+  const listContainer = document.getElementById("affiliateListContainer");
+  const badge = document.getElementById("affiliateBadge");
+
+  if (!btnKeranjang) return;
+
+  // Ambil data produk dari data/affiliate.json
+  fetch("data/affiliate.json")
+    .then((res) => res.json())
+    .then((data) => {
+      badge.textContent = data.length;
+
+      listContainer.innerHTML = data
+        .map(
+          (item) => `
+          <div class="affiliate-item">
+            <img src="${item.gambar}" alt="${item.nama}" loading="lazy">
+            <div class="affiliate-info">
+              <div class="affiliate-platform">${item.platform}</div>
+              <div class="affiliate-title">${item.nama}</div>
+              <div class="affiliate-price">${item.harga}</div>
+            </div>
+            <a href="${item.link}" target="_blank" rel="noopener noreferrer" class="affiliate-buy-btn">
+              Cek Produk
+            </a>
+          </div>
+        `
+        )
+        .join("");
+    })
+    .catch((err) => {
+      console.error("Gagal memuat data affiliate:", err);
+      btnKeranjang.style.display = "none";
+    });
+
+  btnKeranjang.addEventListener("click", () => {
+    modalAffiliate.style.display = "flex";
+  });
+
+  closeModal.addEventListener("click", () => {
+    modalAffiliate.style.display = "none";
+  });
+
+  window.addEventListener("click", (e) => {
+    if (e.target === modalAffiliate) {
+      modalAffiliate.style.display = "none";
+    }
+  });
+});
