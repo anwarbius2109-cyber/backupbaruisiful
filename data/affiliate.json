@@ -9,17 +9,10 @@
   },
   {
     "id": 2,
-    "nama": "Kotak Seserahan Acrylic Mewah 1 Set",
+    "nama": "Produk Rekomendasi 2",
     "harga": "Rp 185.000",
     "platform": "TikTok Shop",
-    "gambar": "assets/affiliate/buku-tamu.jpg"
+    "gambar": "assets/affiliate/Depot Digital.png",
     "link": "https://vt.tiktok.com/contoh-link-affiliate-2"
-  },
-  {
-    "id": 3,
-    "nama": "Souvenir Pouch Kulit Custom Nama",
-    "harga": "Rp 4.500",
-    "platform": "Shopee",
-    "gambar": "assets/affiliate/buku-tamu.jpg"
-    "link": "https://shope.ee/contoh-link-affiliate-3"
   }
+]
