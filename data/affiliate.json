@@ -4,7 +4,7 @@
     "nama": "Buku Tamu Pernikahan Aesthetic Custom",
     "harga": "Rp 35.000",
     "platform": "Shopee",
-    "gambar": "https://via.placeholder.com/150?text=Buku+Tamu",
+    "gambar": "assets/katalog/Merah Pita.png",
     "link": "https://shope.ee/contoh-link-affiliate-1"
   },
   {
@@ -12,7 +12,7 @@
     "nama": "Kotak Seserahan Acrylic Mewah 1 Set",
     "harga": "Rp 185.000",
     "platform": "TikTok Shop",
-    "gambar": "https://via.placeholder.com/150?text=Seserahan",
+    "gambar": "assets/affiliate/buku-tamu.jpg"
     "link": "https://vt.tiktok.com/contoh-link-affiliate-2"
   },
   {
@@ -20,7 +20,7 @@
     "nama": "Souvenir Pouch Kulit Custom Nama",
     "harga": "Rp 4.500",
     "platform": "Shopee",
-    "gambar": "https://via.placeholder.com/150?text=Souvenir",
+    "gambar": "assets/affiliate/buku-tamu.jpg"
     "link": "https://shope.ee/contoh-link-affiliate-3"
   }
 ]
