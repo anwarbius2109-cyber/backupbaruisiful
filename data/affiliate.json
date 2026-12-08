@@ -14,5 +14,13 @@
     "platform": "Shopee",
     "gambar": "assets/affiliate/Undangan.webp",
     "link": "https://s.shopee.co.id/60TkK1UeWE"
+  },
+  {
+    "id": 3,
+    "nama": "Souvenir Sendok Garpu Sumpit Kemasan",
+    "harga": "Rp55.000",
+    "platform": "Shopee",
+    "gambar": "assets/affiliate/Souvenir Sendok.webp",
+    "link": "https://s.shopee.co.id/W8pmHvwGn"
   }
 ]
