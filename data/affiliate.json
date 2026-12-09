@@ -1,5 +1,13 @@
 [
   {
+    "id": 0,
+    "nama": "Buku Tamu Pernikahan Custom Nama Kapasitas 250 Tamu",
+    "harga": "Rp18.499",
+    "platform": "Shopee",
+    "gambar": "assets/affiliate/Buku Tamu.webp",
+    "link": "https://s.shopee.co.id/8VB8Gg5ciB"
+  },
+  {
     "id": 1,
     "nama": "Mukena Seserahan Alat sholat Mahar pernikahan",
     "harga": "Rp.255.000 - Rp.328.000",
