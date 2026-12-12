@@ -38,5 +38,13 @@
     "platform": "Shopee",
     "gambar": "assets/affiliate/Souvenir Sendok.webp",
     "link": "https://s.shopee.co.id/W8pmHvwGn"
+    },
+  {
+    "id": 4,
+    "nama": "Souvenir Pernikahan Mangkok Daun Kemasan",
+    "harga": "Rp39.500",
+    "platform": "Shopee",
+    "gambar": "assets/affiliate/Mangkok.webp",
+    "link": "https://s.shopee.co.id/1CfYalCM5"
   }
 ]
